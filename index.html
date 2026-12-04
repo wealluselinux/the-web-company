@@ -7,27 +7,35 @@
   <title>The Web Company</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
   <header class="top-bar">
-    <span class="brand">The Web Company</span>
-    <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
-      <span class="material-symbols-outlined" id="theme-icon">dark_mode</span>
-    </button>
+    <span class="brand"><span class="logo material-symbols-outlined">hub</span>The Web Company</span>
+    <nav class="actions">
+      <a class="chip" href="#apps">Apps</a>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+        <span class="material-symbols-outlined" id="theme-icon">dark_mode</span>
+      </button>
+    </nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1>The Web Company</h1>
-      <p>Every one of our web apps, one tap away.</p>
+      <span class="pill"><span class="material-symbols-outlined">auto_awesome</span><span id="count">3</span> apps and counting</span>
+      <h1>Everything we build,<br><span class="grad">one tap away.</span></h1>
+      <p>Welcome to The Web Company. Pick an app and jump right in.</p>
+      <a class="btn big" href="#apps">Browse apps<span class="material-symbols-outlined">arrow_downward</span></a>
     </section>
 
     <section class="grid" id="apps" aria-label="Apps"></section>
   </main>
 
-  <footer>&copy; <span id="year"></span> The Web Company</footer>
+  <footer>&copy; <span id="year"></span> The Web Company &middot; Made with Material You</footer>
   <script src="apps.js"></script>
   <script src="script.js"></script>
 </body>
