@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Web Company - all our web apps in one place.">
+  <title>The Web Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <span class="brand">The Web Company</span>
+    <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+      <span class="material-symbols-outlined" id="theme-icon">dark_mode</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>The Web Company</h1>
+      <p>Every one of our web apps, one tap away.</p>
+    </section>
+
+    <section class="grid" id="apps" aria-label="Apps"></section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> The Web Company</footer>
+  <script src="apps.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
